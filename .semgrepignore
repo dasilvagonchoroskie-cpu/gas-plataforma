@@ -1,0 +1,4 @@
+# Falso positivo conferido em 29/11/2026.
+# config/ambiente_dev.json guarda so a SUPABASE_ANON_KEY (role "anon"), publica por desenho.
+# A protecao real e o RLS ligado nas tabelas. NUNCA colocar service_role aqui.
+config/ambiente_dev.json
